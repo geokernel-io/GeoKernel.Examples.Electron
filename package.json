@@ -7,6 +7,7 @@
   "type": "commonjs",
   "scripts": {
     "agent-map-assistant": "electron . agent-map-assistant",
+    "text-prompt-change-detection": "electron . text-prompt-change-detection",
     "dsm-to-dtm": "electron . dsm-to-dtm",
     "dsm-to-dtm-profile": "electron . dsm-to-dtm-profile",
     "dsm-to-dtm-accuracy": "electron . dsm-to-dtm-accuracy",

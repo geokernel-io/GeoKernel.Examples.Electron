@@ -20,6 +20,14 @@ previews, runs after confirmation when it changes data, undoes and records with 
 provenance. Needs `geokernel-electron` newer than 1.5.40 (or `GEOKERNEL_ELECTRON_MODULE`).
 See [workflow and setup](examples/agent-map-assistant/README.md).
 
+## TextPromptChangeDetection
+
+Run `npm run text-prompt-change-detection`. Type what to look for ("building", "greenhouse") and
+see where it appeared and disappeared between two dates or over a 9-date series, with a timeline,
+a QA review queue and GeoPackage export (SAM 3, objects tracked from date to date). Needs
+`geokernel-electron` newer than 1.5.40 (or `GEOKERNEL_ELECTRON_MODULE`).
+See [workflow and setup](examples/text-prompt-change-detection/README.md).
+
 ## DsmToDtm
 
 Run `npm run dsm-to-dtm`. Ground beneath buildings: two linked native 3D views of
