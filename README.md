@@ -20,6 +20,13 @@ previews, runs after confirmation when it changes data, undoes and records with 
 provenance. Needs `geokernel-electron` newer than 1.5.40 (or `GEOKERNEL_ELECTRON_MODULE`).
 See [workflow and setup](examples/agent-map-assistant/README.md).
 
+## AgentPlannerBasics
+
+Run `npm run agent-planner-basics`. Five lessons send map requests through the planner one stage
+at a time (proposal, validation, execution, provenance): the same plan gives the same result, bad
+proposals never run, confirmation is bound to one exact plan and the provenance record shows any
+change. See [lessons and setup](examples/agent-planner-basics/README.md).
+
 ## TextPromptChangeDetection
 
 Run `npm run text-prompt-change-detection`. Type what to look for ("building", "greenhouse") and
