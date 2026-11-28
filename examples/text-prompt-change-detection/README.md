@@ -15,7 +15,7 @@ runtime with the change API:
 
 ```powershell
 $env:GEOKERNEL_ELECTRON_MODULE = "D:\projects\GeoKernel.Electron"
-$env:GEOKERNEL_BIN = "D:\projects\GeoKernel\outputsuild\Release"
+$env:GEOKERNEL_BIN = "D:\projects\GeoKernel\outputs\build\Release"
 npm run text-prompt-change-detection
 ```
 

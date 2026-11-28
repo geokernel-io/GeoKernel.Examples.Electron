@@ -28,6 +28,19 @@ a QA review queue and GeoPackage export (SAM 3, objects tracked from date to dat
 `geokernel-electron` newer than 1.5.40 (or `GEOKERNEL_ELECTRON_MODULE`).
 See [workflow and setup](examples/text-prompt-change-detection/README.md).
 
+## SimilaritySearch
+
+Run `npm run similarity-search`. Pick a solar park, lake, town or field (or click the map) and
+rank every 80 m cell of Flevoland by AlphaEarth embedding similarity, with a heat map and ranked
+matches. Needs `geokernel-electron` newer than 1.5.40 (or `GEOKERNEL_ELECTRON_MODULE`).
+See [workflow and setup](examples/similarity-search/README.md).
+
+## VlmImageQA
+
+Run `npm run vlm-image-qa`. Pick an area of an aerial photo; Florence-2 describes it and marks
+objects named in plain language on this computer, and a remote vision model (optional) answers
+questions about it. See [workflow and setup](examples/vlm-image-qa/README.md).
+
 ## DsmToDtm
 
 Run `npm run dsm-to-dtm`. Ground beneath buildings: two linked native 3D views of
