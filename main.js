@@ -10,6 +10,7 @@ process.env.GEOKERNEL_ICON_DIR = path.join(__dirname, "images");
 const EXAMPLES = {
   "agent-map-assistant": "./examples/agent-map-assistant/main",
   "agent-planner-basics": "./examples/agent-planner-basics/main",
+  "spatial-embedding-search": "./examples/spatial-embedding-search/main",
   "text-prompt-change-detection": "./examples/text-prompt-change-detection/main",
   "similarity-search": "./examples/similarity-search/main",
   "vlm-image-qa": "./examples/vlm-image-qa/main",

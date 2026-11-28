@@ -42,6 +42,12 @@ rank every 80 m cell of Flevoland by AlphaEarth embedding similarity, with a hea
 matches. Needs `geokernel-electron` newer than 1.5.40 (or `GEOKERNEL_ELECTRON_MODULE`).
 See [workflow and setup](examples/similarity-search/README.md).
 
+## SpatialEmbeddingSearch
+
+Run `npm run spatial-embedding-search`. Search AlphaEarth embeddings of the Netherlands (3 years,
+2 UTM zones) for places like a seed place, limited to one CRS, extent and time span, with the records
+each filter rejected. See [workflow and setup](examples/spatial-embedding-search/README.md).
+
 ## VlmImageQA
 
 Run `npm run vlm-image-qa`. Pick an area of an aerial photo; Florence-2 describes it and marks

@@ -8,6 +8,7 @@
   "scripts": {
     "agent-map-assistant": "electron . agent-map-assistant",
     "agent-planner-basics": "electron . agent-planner-basics",
+    "spatial-embedding-search": "electron . spatial-embedding-search",
     "text-prompt-change-detection": "electron . text-prompt-change-detection",
     "similarity-search": "electron . similarity-search",
     "vlm-image-qa": "electron . vlm-image-qa",
