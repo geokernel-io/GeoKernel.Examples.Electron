@@ -8,10 +8,11 @@ is shown before anything runs, steps that change data need your confirmation of 
 plan, and every executed workflow can be undone and is recorded with hash-chained
 provenance.
 
-The window is the package's native `ViewerWindow` with a control panel (requests, Run,
-Confirm and run, Discard, Undo last, Provenance) and a conversation log, like the other
-Electron examples. The conversation uses `GisAgent` (evaluate, run, undo, provenance) and
-`propose` (the LLM call, in a worker thread so the window keeps responding).
+The window is the package's native `ViewerWindow` with the SDK agent panel docked next to the
+map (roadmap AGT-05): `addAgentPanel(viewer, {groundingNotes, preparedPlans})` is all the
+example does after loading the layers. The panel has the Try list, the conversation, the plan
+preview with Run / Confirm and run and Discard, Undo last and Provenance...; the planner runs on
+a worker thread so the window keeps responding.
 
 ## Requirements and run
 
@@ -26,7 +27,11 @@ $env:QT_PLUGIN_PATH = $env:GEOKERNEL_BIN
 npm run agent-map-assistant
 ```
 
-With an older package the example stops with a message that the agent API is missing.
+With an older package the example stops with a message that the agent panel is missing.
+
+`npm run agent-map-assistant -- --smoke` drives the panel through the six prepared requests with
+`agentPanelCommand` (confirming the two that change data), undoes the last one, prints one line
+per request and exits with 0 when everything ran. It always uses the prepared plans (`llm: false`).
 
 ## Planner: offline demo or an LLM
 
@@ -54,13 +59,13 @@ the field notes from `agent-demo.json` — no feature data.
 1. The map shows a synthetic neighbourhood: 352 buildings (`ref`, `use`, `floors`,
    `year_built`, `status`), 4 schools, 3 parks and 16 streets.
 2. Pick a request under **Try** and click **Ask**, or type one and click **Send**.
-3. The conversation log lists every step of the plan with its category, effects and
+3. The **Plan** box lists every step of the plan with its category, effects and
    parameters before anything runs. A plan that fails validation is rejected with the reason.
-4. **Run** is enabled for read-only and view-only plans. Plans that change or delete data
-   enable **Confirm and run** instead, which passes that plan's `planId` as the confirmation.
+4. **Run** executes read-only and view-only plans. Plans that change or delete data show
+   **Confirm and run**, which passes that plan's `planId` as the confirmation.
 5. Results follow in the log: tables row by row, measurements with units, feature counts.
 6. **Undo last** reverts every step of the most recent workflow.
-7. **Provenance** lists the hash-chained execution records (each record's hash links to the
+7. **Provenance...** shows the hash-chained execution records (each record's hash links to the
    previous one).
 
 Edits only apply to result layers in memory; the GeoJSON files are never modified. The data
