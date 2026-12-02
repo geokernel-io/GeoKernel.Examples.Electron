@@ -38,6 +38,7 @@ const EXAMPLES = {
   "project-save-load": "./examples/project-save-load/main",
   "layer-styling-and-filtering": "./examples/layer-styling-and-filtering/main",
   "terrain-analysis": "./examples/terrain-analysis/main",
+  "point-cloud-classification": "./examples/point-cloud-classification/main",
   "point-cloud-viewer": "./examples/point-cloud-viewer/main",
   "tiles-3d-streaming": "./examples/tiles-3d-streaming/main",
   "viewshed-analysis": "./examples/viewshed-analysis/main",

@@ -1,0 +1,9 @@
+aside { width: 430px; overflow-x: hidden; }
+h1 small { font-weight: normal; }
+table { width: 100%; border-collapse: collapse; margin-top: 14px; background: #fff; font-size: 12px; table-layout: fixed; }
+th, td { padding: 3px 4px; border-bottom: 1px solid #ddd; text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+th:nth-child(1) { width: 41%; } th:nth-child(2) { width: 17%; } th:nth-child(3) { width: 12%; } th:nth-child(4) { width: 18%; } th:nth-child(5) { width: 12%; }
+th:first-child, td:first-child { text-align: left; }
+.swatch { display: inline-block; width: 11px; height: 11px; margin-right: 5px; vertical-align: -1px; }
+#summary { white-space: pre-line; }
+#errors { color: #b00020; }

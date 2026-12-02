@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'">
+  <title>PointCloudClassification — GeoKernel</title>
+  <link rel="stylesheet" href="../buildings-3d/style.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside>
+    <h1>Zurich, swissSURFACE3D<br><small>300 × 300 m aerial LiDAR crop</small></h1>
+    <label for="provider">Run on</label>
+    <select id="provider"><option value="cpu">CPU</option><option value="cuda">CUDA (falls back to CPU)</option></select>
+    <button id="classify" disabled>Classify with AI</button>
+    <progress id="progress" max="100" value="0"></progress>
+    <label for="display">Display</label>
+    <select id="display" disabled>
+      <option value="0">AI classes</option><option value="1" selected>Source classes (swisstopo)</option>
+      <option value="2">Height</option><option value="3">Intensity</option>
+    </select>
+    <table>
+      <thead><tr><th>Class</th><th>AI points</th><th>Share</th><th>Source pts</th><th>IoU</th></tr></thead>
+      <tbody id="classes"></tbody>
+    </table>
+    <p id="summary">Not classified yet.</p>
+    <p id="errors" role="alert"></p>
+    <p>The model labels every point; the preview shows 250,000 evenly sampled points, the same ones for the AI and the
+      source classes. IoU compares with the provider's classes mapped to the model's classes (3/4/5 vegetation, 1 other).
+      Point cloud: swisstopo swissSURFACE3D (free geodata, attribution required). Model: GeoKernel, trained on IGN
+      FRACTAL (Etalab Open Licence 2.0).</p>
+    <p>Left drag: pan<br>Wheel/right drag: zoom<br>Middle/Ctrl+left drag: orbit<br>Shift+left drag: look</p>
+    <button id="reset">Reset view</button>
+    <p id="status" role="status">Preparing the point cloud and the model…</p>
+  </aside>
+  <script src="renderer.js"></script>
+</body>
+</html>

@@ -26,6 +26,7 @@
     "project-save-load": "electron . project-save-load",
     "layer-styling-and-filtering": "electron . layer-styling-and-filtering",
     "terrain-analysis": "electron . terrain-analysis",
+    "point-cloud-classification": "electron . point-cloud-classification",
     "point-cloud-viewer": "electron . point-cloud-viewer",
     "tiles-3d-streaming": "electron . tiles-3d-streaming",
     "viewshed-analysis": "electron . viewshed-analysis",

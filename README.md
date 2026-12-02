@@ -35,6 +35,14 @@ a QA review queue and GeoPackage export (SAM 3, objects tracked from date to dat
 `geokernel-electron` newer than 1.5.40 (or `GEOKERNEL_ELECTRON_MODULE`).
 See [workflow and setup](examples/text-prompt-change-detection/README.md).
 
+## PointCloudClassification
+
+Run `npm run point-cloud-classification`. Classify every point of an aerial LiDAR crop (Zurich,
+swissSURFACE3D) with a GeoKernel AI model on CPU or CUDA; AI and source classes in the native 3D
+viewer, per-class points and IoU against the provider's classes. Needs `geokernel-electron` newer
+than 1.5.40 (or `GEOKERNEL_ELECTRON_MODULE`).
+See [workflow and setup](examples/point-cloud-classification/README.md).
+
 ## SimilaritySearch
 
 Run `npm run similarity-search`. Pick a solar park, lake, town or field (or click the map) and
