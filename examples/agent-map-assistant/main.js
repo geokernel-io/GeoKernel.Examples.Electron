@@ -16,9 +16,7 @@ const fs = require("fs");
 const path = require("path");
 const { app, BrowserWindow } = require("electron");
 
-// The agent panel ships after geokernel-electron 1.5.40. Until then, point
-// GEOKERNEL_ELECTRON_MODULE at a GeoKernel.Electron checkout that has it.
-const GEOKERNEL_MODULE = process.env.GEOKERNEL_ELECTRON_MODULE || "geokernel-electron";
+const GEOKERNEL_MODULE = "geokernel-electron";
 const geokernel = require(GEOKERNEL_MODULE);
 const { addAgentPanel, agentPanelCommand, ViewerTool, ViewerWindow, findBinDir } = geokernel;
 
@@ -124,8 +122,7 @@ function runSmoke() {
 
 async function start() {
   if (typeof addAgentPanel !== "function" || typeof agentPanelCommand !== "function") {
-    throw new Error("This geokernel-electron package has no agent panel. AgentMapAssistant needs a release newer than 1.5.40 "
-      + "(or GEOKERNEL_ELECTRON_MODULE pointing at a GeoKernel.Electron checkout with it).");
+    throw new Error("This geokernel-electron package has no agent panel. AgentMapAssistant needs geokernel-electron 1.5.41 or newer (npm install).");
   }
   closing = false;
   verifyQtPlatformPlugin();

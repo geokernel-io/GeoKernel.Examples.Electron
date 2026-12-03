@@ -13,9 +13,7 @@ const { Worker } = require("worker_threads");
 const { app, BrowserWindow, ipcMain, screen } = require("electron");
 const { PointCloudViewer } = require("../point-cloud-viewer/point-cloud-viewer");
 
-// The point cloud classifier ships after geokernel-electron 1.5.40. Until then, point
-// GEOKERNEL_ELECTRON_MODULE at a GeoKernel.Electron checkout that has it.
-const GEOKERNEL_MODULE = process.env.GEOKERNEL_ELECTRON_MODULE || "geokernel-electron";
+const GEOKERNEL_MODULE = "geokernel-electron";
 const PANEL = 430;
 const smoke = process.argv.includes("--smoke");  // classify on the CPU, print the result, quit
 const PREVIEW_POINTS = 250000;

@@ -8,13 +8,10 @@ the provider's own classes in the native 3D viewer. Electron port of the Qt
 
 ## Run
 
-The point cloud classifier ships after geokernel-electron **1.5.40**. Until the next release, point
-`GEOKERNEL_ELECTRON_MODULE` at a GeoKernel.Electron checkout and `GEOKERNEL_BIN` at a native runtime
-that contains it:
+Uses the repository's published `geokernel-electron` **1.5.41** package:
 
 ```powershell
-$env:GEOKERNEL_ELECTRON_MODULE = "<GeoKernel.Electron checkout>"
-$env:GEOKERNEL_BIN = "<GeoKernel runtime folder>"
+npm install
 npm run point-cloud-classification
 ```
 

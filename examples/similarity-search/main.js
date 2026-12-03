@@ -11,9 +11,7 @@ const path = require("path");
 const { Worker } = require("worker_threads");
 const { app, BrowserWindow } = require("electron");
 
-// The find-similar API ships after geokernel-electron 1.5.40. Until then, point
-// GEOKERNEL_ELECTRON_MODULE at a GeoKernel.Electron checkout that has it.
-const GEOKERNEL_MODULE = process.env.GEOKERNEL_ELECTRON_MODULE || "geokernel-electron";
+const GEOKERNEL_MODULE = "geokernel-electron";
 const { SimilaritySearch, ViewerTool, ViewerWindow, findBinDir } = require(GEOKERNEL_MODULE);
 
 const TITLE = "Find similar";
@@ -129,8 +127,7 @@ function verifyQtPlatformPlugin() {
 
 async function start() {
   if (typeof SimilaritySearch !== "function") {
-    throw new Error("This geokernel-electron package has no find-similar API. SimilaritySearch needs a release newer than 1.5.40 "
-      + "(or GEOKERNEL_ELECTRON_MODULE pointing at a GeoKernel.Electron checkout with it).");
+    throw new Error("This geokernel-electron package has no find-similar API. SimilaritySearch needs geokernel-electron 1.5.41 or newer (npm install).");
   }
   closing = false;
   verifyQtPlatformPlugin();

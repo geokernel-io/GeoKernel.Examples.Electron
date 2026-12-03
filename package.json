@@ -198,7 +198,7 @@
   },
   "dependencies": {
     "adm-zip": "^0.5.16",
-    "geokernel-electron": "1.5.39",
+    "geokernel-electron": "1.5.41",
     "koffi": "2.16.2",
     "yauzl": "2.10.0"
   },

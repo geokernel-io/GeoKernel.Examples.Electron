@@ -5,7 +5,7 @@ the standard native control panel. Analyze, select candidates, edit vertices,
 review and export approved GeoJSON. No browser-based map or local SDK build is used.
 
 Requires Windows x64, Node.js/npm, a supported graphics driver and a valid
-GeoKernel license. Uses published `geokernel-electron@1.5.39`; GDAL/ONNX and
+GeoKernel license. Uses published `geokernel-electron@1.5.41`; GDAL/ONNX and
 native viewing come from that package. From the repository root:
 
 ```powershell

@@ -8,12 +8,10 @@ The control panel picks the query: the "Search in" list sets both the CRS and th
 
 ## Run
 
-The embedding index binding ships after geokernel-electron **1.5.40**. Until then, point the example at
-a GeoKernel.Electron checkout and a native runtime:
+Uses the repository's published `geokernel-electron` **1.5.41** package:
 
 ```powershell
-$env:GEOKERNEL_ELECTRON_MODULE = "D:\projects\GeoKernel.Electron"
-$env:GEOKERNEL_BIN = "D:\projects\GeoKernel\outputs\build\Release"
+npm install
 npm run spatial-embedding-search
 ```
 

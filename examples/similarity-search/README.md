@@ -8,13 +8,10 @@ viewer window and control panel.
 
 ## Run
 
-The find-similar API ships after geokernel-electron **1.5.40**. Until the next release, point
-`GEOKERNEL_ELECTRON_MODULE` at a GeoKernel.Electron checkout and `GEOKERNEL_BIN` at a native
-runtime with the API:
+Uses the repository's published `geokernel-electron` **1.5.41** package:
 
 ```powershell
-$env:GEOKERNEL_ELECTRON_MODULE = "D:\projects\GeoKernel.Electron"
-$env:GEOKERNEL_BIN = "D:\projects\GeoKernel\outputs\build\Release"
+npm install
 npm run similarity-search
 ```
 

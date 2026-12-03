@@ -16,18 +16,13 @@ a worker thread so the window keeps responding.
 
 ## Requirements and run
 
-Requires Windows x64 and a valid GeoKernel license. The agent API ships after
-`geokernel-electron` **1.5.40**; until that release, point the example at a GeoKernel.Electron
-checkout with it and at a native runtime built from source:
+Requires Windows x64 and a valid GeoKernel license. Uses the repository's
+published `geokernel-electron` **1.5.41** package:
 
 ```powershell
-$env:GEOKERNEL_ELECTRON_MODULE = "D:\projects\GeoKernel.Electron"
-$env:GEOKERNEL_BIN = "D:\projects\GeoKernel\outputs\build\Release"
-$env:QT_PLUGIN_PATH = $env:GEOKERNEL_BIN
+npm install
 npm run agent-map-assistant
 ```
-
-With an older package the example stops with a message that the agent panel is missing.
 
 `npm run agent-map-assistant -- --smoke` drives the panel through the six prepared requests with
 `agentPanelCommand` (confirming the two that change data), undoes the last one, prints one line

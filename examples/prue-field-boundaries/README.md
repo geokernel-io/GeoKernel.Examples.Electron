@@ -4,7 +4,7 @@ Fields of The World / PRUE EfficientNet-B5 CC-BY field segmentation on the pinne
 
 ## SDK and launch
 
-Uses the published **geokernel-electron 1.5.39** npm package, including its native runtime and Qt plugins. No sibling SDK source repository or local native build is needed.
+Uses the published **geokernel-electron 1.5.41** npm package, including its native runtime and Qt plugins. No sibling SDK source repository or local native build is needed.
 
 From the repository root:
 
@@ -32,4 +32,4 @@ Shared input cache: `%LOCALAPPDATA%/GeoKernel/Examples/GeoAI` or `GEOKERNEL_EXAM
 
 Retain model weight CC-BY-4.0, upstream MIT, attribution and conversion notices. The FULL model variant is not used. See [data-sources.md](data-sources.md) for exact URLs, hashes, band order and attribution. No embedded license key, smoke mode or application test flags are included.
 
-PRUE model v2 uses the same CCBY checkpoint at native resolution with 384 × 384 tiles and 128-pixel overlap. It requires SDK 1.5.39. Larger context reduces the rectangular top-left omission in this sample; this is a visual regression check, not a general accuracy benchmark. Model v1 remains available under its original URL.
+PRUE model v2 uses the same CCBY checkpoint at native resolution with 384 × 384 tiles and 128-pixel overlap. It requires SDK 1.5.39 or newer. Larger context reduces the rectangular top-left omission in this sample; this is a visual regression check, not a general accuracy benchmark. Model v1 remains available under its original URL.

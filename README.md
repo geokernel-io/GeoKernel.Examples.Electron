@@ -17,7 +17,7 @@ From the repository root, install dependencies with `npm install` and run an exa
 Run `npm run agent-map-assistant`. Ask for map operations in plain language; an LLM (or the
 offline demo's prepared plans) proposes a workflow DSL v2 plan that GeoKernel validates,
 previews, runs after confirmation when it changes data, undoes and records with hash-chained
-provenance. Needs `geokernel-electron` newer than 1.5.40 (or `GEOKERNEL_ELECTRON_MODULE`).
+provenance. Needs `geokernel-electron` 1.5.41 or newer.
 See [workflow and setup](examples/agent-map-assistant/README.md).
 
 ## AgentPlannerBasics
@@ -32,22 +32,22 @@ change. See [lessons and setup](examples/agent-planner-basics/README.md).
 Run `npm run text-prompt-change-detection`. Type what to look for ("building", "greenhouse") and
 see where it appeared and disappeared between two dates or over a 9-date series, with a timeline,
 a QA review queue and GeoPackage export (SAM 3, objects tracked from date to date). Needs
-`geokernel-electron` newer than 1.5.40 (or `GEOKERNEL_ELECTRON_MODULE`).
+`geokernel-electron` 1.5.41 or newer.
 See [workflow and setup](examples/text-prompt-change-detection/README.md).
 
 ## PointCloudClassification
 
 Run `npm run point-cloud-classification`. Classify every point of an aerial LiDAR crop (Zurich,
 swissSURFACE3D) with a GeoKernel AI model on CPU or CUDA; AI and source classes in the native 3D
-viewer, per-class points and IoU against the provider's classes. Needs `geokernel-electron` newer
-than 1.5.40 (or `GEOKERNEL_ELECTRON_MODULE`).
+viewer, per-class points and IoU against the provider's classes. Needs `geokernel-electron` 1.5.41
+or newer.
 See [workflow and setup](examples/point-cloud-classification/README.md).
 
 ## SimilaritySearch
 
 Run `npm run similarity-search`. Pick a solar park, lake, town or field (or click the map) and
 rank every 80 m cell of Flevoland by AlphaEarth embedding similarity, with a heat map and ranked
-matches. Needs `geokernel-electron` newer than 1.5.40 (or `GEOKERNEL_ELECTRON_MODULE`).
+matches. Needs `geokernel-electron` 1.5.41 or newer.
 See [workflow and setup](examples/similarity-search/README.md).
 
 ## SpatialEmbeddingSearch
@@ -111,7 +111,7 @@ See [workflow and notes](examples/dsm-ortho-to-dtm/README.md).
 Run `npm run building-change-review`. The sample automatically prepares Oosterwold
 2016/2025 imagery and the HOTOSM model, then provides synchronized maps, change
 candidates, vertex editing, review decisions and approved-only GeoJSON export.
-Uses the published SDK 1.5.39.
+Uses the published SDK 1.5.41.
 See [workflow and verified inputs](examples/building-change-review/README.md).
 
 ## Resources
@@ -130,7 +130,7 @@ Run `npm run roads-on-terrain`. The sample automatically downloads the Sagrada
 Família DEM, orthophoto and roads. Controls include road visibility, color,
 opacity, terrain resolution and vertical exaggeration.
 
-The example uses the published `geokernel-electron@1.5.39` package. No local SDK build is required.
+The example uses the published `geokernel-electron@1.5.41` package. No local SDK build is required.
 
 ## Buildings3D
 
@@ -140,7 +140,7 @@ terrain, with an illustrative default height of 9 metres. Change the height
 and select **Apply height / Reload sample**. Visibility, color, opacity and
 terrain exaggeration are also adjustable.
 
-The example uses the published `geokernel-electron@1.5.39` package. No local SDK build is required.
+The example uses the published `geokernel-electron@1.5.41` package. No local SDK build is required.
 
 ## ModelPlacement
 
@@ -150,20 +150,20 @@ latitude, height above terrain, heading, pitch, roll and scale can be changed
 with **Apply placement / Reload**. Model visibility, imagery, focus and terrain
 exaggeration controls are included. No placeholder model is displayed.
 
-The example uses the published `geokernel-electron@1.5.39` package. No local SDK build is required.
+The example uses the published `geokernel-electron@1.5.41` package. No local SDK build is required.
 Placement is approximate. The model download retains its source and license.
 
 ## ViewshedAnalysis
 
-Uses the published GeoKernel 1.5.39 package. No local SDK build or DLL override is required.
+Uses the published GeoKernel 1.5.41 package. No local SDK build or DLL override is required.
 
 ## LayerStylingAndFiltering
 
-Uses the published GeoKernel 1.5.39 package. No local SDK build or DLL override is required.
+Uses the published GeoKernel 1.5.41 package. No local SDK build or DLL override is required.
 
 ## ProjectSaveLoad
 
-Uses the published GeoKernel 1.5.39 package. No local SDK build or DLL override is required.
+Uses the published GeoKernel 1.5.41 package. No local SDK build or DLL override is required.
 ## GlobeHello
 
 ```powershell
@@ -171,7 +171,7 @@ npm install
 npm run globe-hello
 ```
 
-Uses the published `geokernel-electron@1.5.39` package, including its native
+Uses the published `geokernel-electron@1.5.41` package, including its native
 runtime. No local SDK build or manual DLL copying is required. Windows x64
 and a Vulkan-capable graphics driver are required for this embedded example.
 
@@ -190,7 +190,7 @@ before its parent closes. No application test modes are included.
 Run `npm run globe-terrain-navigation` from the repository root. Opens above
 Barcelona with real Esri imagery, DEM, atmosphere and sunlight. Includes nine
 camera controls, four feature toggles, the application icon and fixed-height
-status bar. Uses the published 1.5.39 package and the GlobeHello TLS path fix.
+status bar. Uses the published 1.5.41 package and the GlobeHello TLS path fix.
 See [example instructions](examples/globe-terrain-navigation/README.md).
 
 ## GlobeVectorStyling
@@ -198,7 +198,7 @@ See [example instructions](examples/globe-terrain-navigation/README.md).
 [GlobeVectorStyling](examples/globe-vector-styling/README.md) downloads real Sagrada
 Familia buildings and displays them over Esri imagery. Includes attribute colors,
 fills, labels, opacity, base color, camera reset and identification. Uses the
-published SDK 1.5.39 with automatic installation.
+published SDK 1.5.41 with automatic installation.
 
 ~~~powershell
 npm run globe-vector-styling
@@ -207,7 +207,7 @@ npm run globe-vector-styling
 ## GlobeBuildings (Electron)
 
 Displays real Sagrada Familia building footprints over Esri imagery with atmosphere.
-The published `geokernel-electron` 1.5.39 SDK installs through `npm install`; the
+The published `geokernel-electron` 1.5.41 SDK installs through `npm install`; the
 building sample downloads automatically and is cached in `outputs/data`.
 
 ```powershell
@@ -229,7 +229,7 @@ No diagnostics or smoke-test modes are included.
 ## GlobeModelPlacement (Electron)
 
 Displays the real Sagrada Familia glTF model with Esri imagery and atmosphere,
-using published `geokernel-electron` 1.5.39. The shared sample-data helper downloads
+using published `geokernel-electron` 1.5.41. The shared sample-data helper downloads
 and extracts the model, buffers and textures on first launch and reuses the
 `outputs/data/sagrada_familia_3d_model` cache afterward.
 
@@ -267,7 +267,7 @@ npm install
 npm run globe-raster-services
 ```
 
-Uses published `geokernel-electron` 1.5.39. The shared sample-data helper automatically
+Uses published `geokernel-electron` 1.5.41. The shared sample-data helper automatically
 downloads and extracts the GeoTIFF archives on first launch, then reuses
 `outputs/data/sagrada_familia_ortophoto` and `outputs/data/sagrada_familia_terrain`.
 Loading uses asynchronous SDK jobs. Includes the shared icon, fixed 24-pixel status
@@ -279,7 +279,7 @@ for initial downloads and satellite imagery.
 
 ## Globe terrain analysis
 
-Run `npm run globe-terrain-analysis` with the published GeoKernel SDK 1.5.39.
+Run `npm run globe-terrain-analysis` with the published GeoKernel SDK 1.5.41.
 The example downloads and caches the real Sagrada Familia DEM automatically,
 opens Barcelona with Esri imagery and atmosphere, and keeps DEM color shading off.
 
@@ -295,7 +295,7 @@ ground path rather than the elevated ray. If terrain changes during calculation,
 the result is marked stale; wait for loading to settle and select again.
 
 
-## Native AI task examples — published SDK 1.5.39
+## Native AI task examples — published SDK 1.5.41
 
 - [Dynamic World inference](examples/dynamic-world-inference/README.md): `npm run dynamic-world-inference`; fixed Sentinel-2 input, native background classification, opacity slider and explicit Shapefile export.
 
@@ -307,7 +307,7 @@ the result is marked stale; wait for loading to settle and select again.
 
 - [PRUE field boundaries](examples/prue-field-boundaries/README.md): `npm run prue-field-boundaries`; two-period eight-band input, worker RGB display and field-interior Shapefile export.
 
-These workflows use geokernel-electron 1.5.39 from npm, including its native runtime. Run npm install once, then use the commands above. Model and sample downloads are verified and cached automatically.
+These workflows use geokernel-electron 1.5.41 from npm, including its native runtime. Run npm install once, then use the commands above. Model and sample downloads are verified and cached automatically.
 
 - [SAM3 segmentation](examples/sam3-segmentation-inference/README.md): `npm run sam3-segmentation-inference`; text/point/box prompts, draft acceptance and Shapefile/GeoTIFF export.
 - [SEN2SR super resolution](examples/sen2sr-super-resolution/README.md): `npm run sen2sr-super-resolution`; shared-contrast comparison and four-band Float32 GeoTIFF export.

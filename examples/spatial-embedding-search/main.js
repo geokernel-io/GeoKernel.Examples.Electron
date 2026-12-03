@@ -13,9 +13,7 @@ const path = require("path");
 const { Worker } = require("worker_threads");
 const { app, BrowserWindow } = require("electron");
 
-// The embedding index binding ships after geokernel-electron 1.5.40. Until then, point
-// GEOKERNEL_ELECTRON_MODULE at a GeoKernel.Electron checkout that has it.
-const GEOKERNEL_MODULE = process.env.GEOKERNEL_ELECTRON_MODULE || "geokernel-electron";
+const GEOKERNEL_MODULE = "geokernel-electron";
 const { SpatialEmbeddingIndex, ViewerTool, ViewerWindow, findBinDir } = require(GEOKERNEL_MODULE);
 
 const TITLE = "Spatial embedding search";
@@ -249,8 +247,7 @@ function verifyQtPlatformPlugin() {
 
 async function start() {
   if (typeof SpatialEmbeddingIndex !== "function") {
-    throw new Error("This geokernel-electron package has no SpatialEmbeddingIndex. SpatialEmbeddingSearch needs a release newer than 1.5.40 "
-      + "(or GEOKERNEL_ELECTRON_MODULE pointing at a GeoKernel.Electron checkout with it).");
+    throw new Error("This geokernel-electron package has no SpatialEmbeddingIndex. SpatialEmbeddingSearch needs geokernel-electron 1.5.41 or newer (npm install).");
   }
   closing = false;
   verifyQtPlatformPlugin();

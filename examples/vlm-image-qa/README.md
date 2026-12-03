@@ -8,12 +8,10 @@ shows the full answer.
 
 ## Run
 
-The VLM assistant API ships after geokernel-electron **1.5.40**. Until then, point the example at
-a GeoKernel.Electron checkout and a native runtime with the API:
+Uses the repository's published `geokernel-electron` **1.5.41** package:
 
 ```powershell
-$env:GEOKERNEL_ELECTRON_MODULE = "D:\projects\GeoKernel.Electron"
-$env:GEOKERNEL_BIN = "D:\projects\GeoKernel\outputs\build\Release"
+npm install
 npm run vlm-image-qa
 ```
 

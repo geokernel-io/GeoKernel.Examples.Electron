@@ -4,7 +4,7 @@ Google Dynamic World nine-class land-cover classification on the fixed Spain Sen
 
 ## SDK and launch
 
-Uses the published **geokernel-electron 1.5.39** npm package, including its native runtime and Qt plugins. No sibling SDK source repository or local native build is needed.
+Uses the published **geokernel-electron 1.5.41** npm package, including its native runtime and Qt plugins. No sibling SDK source repository or local native build is needed.
 
 From the repository root:
 
